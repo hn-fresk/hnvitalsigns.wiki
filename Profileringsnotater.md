@@ -1,5 +1,21 @@
-Generelt – profilene til nå er «åpne». Dvs, har ikke utelukket noen properties enda.
+# Oppsummert - åpne spørsmål:
+* Åpne vs lukkede profiler
+* Derivere fra vital sign/<spesifik profil> vs direkte fra Observation
+* Subject: skal eller skal vi ikke referere til en url med Patient?
+* Encounter - system.value?
+* Performer - både forfatter og organisasjon? Trenger vi DIPS's "standardnummer" som identifier?
+* Skal vi bruke Device? (contained ressurs?)
+* Note: referanse til Practitioner?
+* for verdisett til bodysite og method - rett/ok å binde til ulike verdisett for ulike profiler?
+* ActiveHeating – Annotation (skal det være et tekstfelt eller bindes mot et verdisett?)
+* Heatingdevice – igjen, device – noe som er realistisk å få med her/viktig nok til å profilere inn? 
+* environmental_conditions – skal dette bindes mot et verdisett? Står som reference(Environment) i spec, men dette finnes ikke.
+* Levelofexertion – står som Reference(Exertion), dette finnes ikke. Høres ut som man kan binde mot et verdisett?
+* Coding vs CodeableConcept (bruk av coding gjør at man kun kan bruke ett kodesystem: https://fhirblog.com/2013/10/22/fhir-coding-and-the-codeableconcept-datatype/)
 
+
+
+**Nedenfor er notater som gjelder kun v0.3 i repoet - finnes nå nyere**
 # HNBodyWeight
 Subject – bruker identifier- la til FNR, DNR og HNR (ikke en oid på denne foreløpig). Burde vært referenced – nasjonal profil vil neste garantert ha en reference til no-basis-patient.
 
