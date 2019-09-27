@@ -27,3 +27,5 @@ DIPS får fra Metavision "**Regelmessig puls**" og lagrer dette ned i openEHR so
 Problemet er at et system lagrer ned med en display value, og får senere returnert en annen display value. 
 
 Hva mener dere om dette?
+
+BNA: Jeg tanker at dette er greit. Stort sett. Så lenge den semantiske betydningen er ekvivalent. Da vil samme verdi ha samme tekst internt i systemene. 
