@@ -6,6 +6,7 @@
 * Performer - både forfatter og organisasjon? Trenger vi DIPS's "standardnummer" som identifier?
 * Skal vi bruke Device? (contained ressurs?)
 * Note: referanse til Practitioner?
+* ValueSets - p.t bruker vi de feil. Først definere CodeSystem, så lage ValueSet som inkluderer hele eller deler av CodeSystem
 * for verdisett til bodysite og method - rett/ok å binde til ulike verdisett for ulike profiler?
 * ActiveHeating – Annotation (skal det være et tekstfelt eller bindes mot et verdisett?)
 * Heatingdevice – igjen, device – noe som er realistisk å få med her/viktig nok til å profilere inn? 
