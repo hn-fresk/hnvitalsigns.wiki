@@ -1,11 +1,11 @@
 # Aktuelle vitalparameter
-* Høyde
-* Vekt
-* Temperatur
-* Blodtrykk
-* Puls
-* Respirasjon
-* Oksygenmetning
+* [Høyde](https://arketyper.no/ckm/archetypes/1078.36.2274)
+* [Vekt](https://arketyper.no/ckm/archetypes/1078.36.2273)
+* [Temperatur](https://arketyper.no/ckm/archetypes/1078.36.1855)
+* [Blodtrykk](https://arketyper.no/ckm/archetypes/1078.36.2165)
+* [Puls](https://arketyper.no/ckm/archetypes/1078.36.57)
+* [Respirasjon](https://arketyper.no/ckm/archetypes/1078.36.2280)
+* [Oksygenmetning](https://arketyper.no/ckm/archetypes/1078.36.53)
 
 # FHIR profiler (HN-spesifikk / Nasjonal)
 * HNBodyHeight / NoObservationBodyHeight
